@@ -20,14 +20,14 @@ window.CONFIG = {
    * Как подключить бесплатную базу Supabase — см. README.md, раздел «Брони для всех гостей».
    */
   backend: {
-    supabaseUrl: '',      // например: 'https://abcdxyz.supabase.co'
-    supabaseAnonKey: ''   // публичный anon / publishable ключ
+    supabaseUrl: 'https://kubercgqufrzlejpqrha.supabase.co',      // например: 'https://abcdxyz.supabase.co'
+    supabaseAnonKey: 'sb_publishable_2gPlKMOVxxUOJJuzLmTRSw_MGxkAbaW'   // публичный anon / publishable ключ
   },
 
   // Лимиты на одного гостя (без имени: гость определяется браузером). Те же числа лежат в supabase.sql (enforce_limit).
   // Всего позиций в категориях 26, гостей около 8: по 3 позиции хватает всем, и один гость не заберёт всё.
   maxPerGuest: 3,         // сколько позиций в обычных категориях может занять один гость (по одной в категории)
-  showModeHint: true,     // подсказка «локальный режим» в статус-строке (выключи после подключения базы)
+  showModeHint: false,     // подсказка «локальный режим» в статус-строке (выключи после подключения базы)
   autoImages: true,       // пытаться подтянуть картинку товара по ссылке через microlink.io, если image не указан
   counterStart: 0         // с какого числа стартует счётчик посетителей
 };
