@@ -33,13 +33,13 @@ window.CATEGORIES = [
   {
     id: 'plates', title: 'Плоские тарелки', icon: '🍽️', slots: 3,
     note: 'Керамика типа ручной работы. Ориентир: вайб с картинки.',
-    vibe: ['img/vibe/plates-1.jpg', 'img/vibe/j-plates-1.jpg', 'img/vibe/plates-2.jpg'],
+    vibe: ['img/vibe/plates-u1.jpg', 'img/vibe/plates-u2.jpg', 'img/vibe/plates-u3.jpg', 'img/vibe/plates-u4.jpg'],
     search: 'керамическая тарелка ручной работы'
   },
   {
     id: 'dishes', title: 'Сервировочные блюда', icon: '🥗', slots: 2,
     note: 'Большие блюда для стола. Тоже по вайбу с картинки: керамика, глазурь, необычные формы.',
-    vibe: ['img/vibe/dishes-1.jpg', 'img/vibe/j-dishes-1.jpg', 'img/vibe/j-dishes-2.jpg'],
+    vibe: ['img/vibe/dishes-u1.jpg', 'img/vibe/dishes-u2.jpg', 'img/vibe/dishes-u3.jpg'],
     search: 'сервировочное блюдо керамика'
   },
   {
@@ -93,7 +93,7 @@ window.CATEGORIES = [
   {
     id: 'own', title: 'Подарю своё', icon: '✨', kind: 'own',
     note: 'Если из списка ничего не подошло, это нормально: приноси своё! Бронировать и отмечаться тут не нужно, ограничений нет, каждый может подарить что-то своё. Ориентир: общий вайб картинок и списков (ручная керамика, необычные цвета и формы, тёплый свет). Только не кружки 🙂',
-    vibe: ['img/vibe/pinterest-1.jpg', 'img/vibe/own-u1.jpg', 'img/vibe/j-own-1.jpg', 'img/vibe/own-3.jpg', 'img/vibe/own-u2.jpg', 'img/vibe/j-own-2.jpg', 'img/vibe/own-1.jpg', 'img/vibe/own-u4.jpg', 'img/vibe/j-own-3.jpg', 'img/vibe/pinterest-2.jpg', 'img/vibe/own-9.jpg', 'img/vibe/own-u3.jpg', 'img/vibe/j-own-4.jpg', 'img/vibe/own-4.jpg', 'img/vibe/own-u5.jpg', 'img/vibe/j-own-5.jpg', 'img/vibe/own-12.jpg', 'img/vibe/own-5.jpg', 'img/vibe/j-own-6.jpg', 'img/vibe/own-2.jpg', 'img/vibe/own-8.jpg', 'img/vibe/own-13.jpg', 'img/vibe/own-11.jpg', 'img/vibe/own-14.jpg']
+    vibe: ['img/vibe/pinterest-1.jpg', 'img/vibe/own-u1.jpg', 'img/vibe/j-own-1.jpg', 'img/vibe/own-u2.jpg', 'img/vibe/j-own-2.jpg', 'img/vibe/own-1.jpg', 'img/vibe/own-u4.jpg', 'img/vibe/j-own-3.jpg', 'img/vibe/pinterest-2.jpg', 'img/vibe/own-u3.jpg', 'img/vibe/j-own-4.jpg', 'img/vibe/own-4.jpg', 'img/vibe/own-u5.jpg', 'img/vibe/j-own-5.jpg', 'img/vibe/own-12.jpg', 'img/vibe/own-5.jpg', 'img/vibe/j-own-6.jpg', 'img/vibe/own-2.jpg', 'img/vibe/own-8.jpg', 'img/vibe/own-13.jpg', 'img/vibe/own-14.jpg']
   }
 ];
 
