@@ -431,3 +431,10 @@ select { font: 16px var(--font); }
 .cat-own .vibe-row .vibe-thumb.wide { grid-column: span 2; aspect-ratio: 2 / 1; }
 .cat-own .vibe-row .vibe-cap { grid-column: 1 / -1; }
 @media (max-width: 599px) { .cat-own .vibe-row { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); } }
+
+/* Объявление о смене времени */
+.time-old { color: #808080; font-weight: normal; text-decoration: line-through; text-decoration-thickness: 2px; margin-right: 4px; }
+.time-new { color: #d00000; background: #ffff66; padding: 0 6px; font-weight: bold; box-shadow: 0 0 0 1px #d00000; }
+.notice { margin: 8px 0 0; padding: 6px 10px; background: #ffffcc; border: 2px solid #d00000; box-shadow: var(--bevel-out); color: #000; font-weight: bold; font-size: 15px; line-height: 1.5; }
+.notice[hidden] { display: none; }
+.notice .time-new { font-size: 1.1em; }
