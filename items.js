@@ -43,10 +43,10 @@ window.CATEGORIES = [
     search: 'сервировочное блюдо керамика'
   },
   {
-    id: 'glasses', title: 'Бокалы', icon: '🥂', slots: 3,
-    note: 'Бокалы или прямые, или коктейльные двухцветные (такие есть в Depo). Не для шампанского.',
-    vibe: ['img/vibe/glasses-1.jpg', 'img/vibe/j-glasses-1.jpg', 'img/vibe/glasses-2.jpg'],
-    search: 'бокалы для коктейлей цветное стекло'
+    id: 'hangers', title: 'Вешалки (плечики)', icon: '🧥', slots: 3,
+    note: 'Обычные деревянные вешалки-плечики для одежды.',
+    vibe: ['img/vibe/hangers-1.jpg', 'img/vibe/hangers-2.jpg', 'img/vibe/hangers-3.jpg'],
+    search: 'деревянные вешалки плечики для одежды'
   },
   {
     id: 'bowls', title: 'Пиалки (набор пиалочек)', icon: '🥣', slots: 3,
@@ -149,20 +149,6 @@ window.EXAMPLES = [
     title: 'Маленькая простая настольная лампа',
     url: 'https://www.zarahome.com/lv/maza-vienkrasaina-galda-lampa-l45193047?pelement=513215304',
     image: 'img/products/zara-lamp-small-simple.jpg' },
-
-  /* ---------- Бокалы ---------- */
-  { id: 'glass-depo-moderna', cat: 'glasses', shop: 'Depo',
-    title: 'Бокалы для вина Moderna, 450 мл, 4 шт.',
-    url: 'https://online.depo.lv/product/529760',
-    image: 'img/products/depo-529760.jpg' },
-  { id: 'glass-ksenukai-ray-06', cat: 'glasses', shop: 'Ksenukai',
-    title: 'Бокал для вина Bohemia Crystalex Ray, стекло, 0,6 л',
-    url: 'https://www.ksenukai.lv/ru/p/bokal-dlya-vina-bohemia-crystalex-ray-steklo-0-6-l/10ttw',
-    image: 'img/products/ksenukai-ray-06.jpg' },
-  { id: 'glass-ksenukai-ray-04', cat: 'glasses', shop: 'Ksenukai',
-    title: 'Бокал для вина Bohemia Crystalex Ray, стекло, 0,4 л',
-    url: 'https://www.ksenukai.lv/ru/p/bokal-dlya-vina-bohemia-crystalex-ray-steklo-0-4-l/10ttv',
-    image: 'img/products/ksenukai-ray-04.jpg' },
 
   /* ---------- Подсвечники ---------- */
   { id: 'candle-ksenukai-domoletti-blue', cat: 'candles', shop: 'Ksenukai',

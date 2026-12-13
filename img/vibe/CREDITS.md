@@ -7,8 +7,6 @@
 |---|---|---|---|
 | bowls-1.jpg | https://unsplash.com/photos/assorted-bowls-on-brown-surface-ypi0l7vP0Vw | khloe arledge | Unsplash |
 | bowls-2.jpg | https://www.pexels.com/photo/colorful-ceramic-plates-and-bowls-3847437/ | ready made | Pexels |
-| glasses-1.jpg | https://unsplash.com/photos/a-close-up-of-a-glass-on-a-table-Y6n3T4fXrJA | Harper Sunday | Unsplash |
-| glasses-2.jpg | https://unsplash.com/photos/a-row-of-colorful-glass-cups-sitting-next-to-each-other-Nm48ClNgd1k | Meg MacDonald | Unsplash |
 | own-1.jpg | https://unsplash.com/photos/modern-wooden-sideboard-with-decorative-items-and-lamp-UrQeWGobTnI | Imani Bahati | Unsplash |
 | own-2.jpg | https://unsplash.com/photos/a-vase-with-a-branch-in-it-sitting-on-a-window-sill-gJ0oj_9MjXI | Maarten Deckers | Unsplash |
 | own-4.jpg | https://www.pexels.com/photo/wood-couple-art-creative-9736680/ | Koolshooters | Pexels |
@@ -20,7 +18,6 @@
 | own-13.jpg | https://www.pexels.com/photo/a-close-up-shot-of-pillows-on-a-bed-4271665/ | alleksana | Pexels |
 | own-14.jpg | https://unsplash.com/photos/a-small-vase-with-dried-flowers-on-a-table-hRmF0N_tWOQ | Mikhail Mamaev | Unsplash |
 | j-bowls-1.jpg | https://unsplash.com/photos/white-ceramic-bowls-on-brown-wooden-table-f0DVSMW5Pxg | Andrew Valdivia | Unsplash |
-| j-glasses-1.jpg | https://unsplash.com/photos/a-glass-and-a-flower-on-a-tray-8wiZvzwUHeU | Priscilla Luna Riguera | Unsplash |
 | j-pillows-1.jpg | https://www.pexels.com/photo/pillows-on-the-bed-7055754/ | Pavel Danilyuk | Pexels |
 | j-pillows-2.jpg | https://www.pexels.com/photo/lamps-over-pillows-on-bed-18601964/ | Aljona Ovtšinnikova | Pexels |
 | j-candles-1.jpg | https://www.pexels.com/photo/minimalist-tall-candle-in-modern-holder-39238773/ | Jessika Arraes | Pexels |
@@ -40,5 +37,8 @@
 | j-own-6.jpg | https://unsplash.com/photos/a-couple-of-vases-that-have-flowers-in-them--1ZOkqWiI98 | Alona Gross | Unsplash |
 
 Картинки own-u1..own-u5 тоже присланы владельцем сайта.
+| hangers-1.jpg | https://www.pexels.com/photo/closeup-photography-of-clothes-hanger-1148962/ | Pexels | Pexels |
+| hangers-2.jpg | https://www.pexels.com/photo/assorted-clothes-996329/ | Pexels | Pexels |
+| hangers-3.jpg | https://www.pexels.com/photo/wooden-hanger-on-indoor-wall-12708056/ | Pexels | Pexels |
 
 Картинки plates-u1..u4 и dishes-u1..u3 присланы владельцем сайта.
