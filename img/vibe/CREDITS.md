@@ -1,7 +1,7 @@
 # Источники картинок-ориентиров (img/vibe)
 
 Фото найдены на бесплатных сайтах (лицензии Unsplash и Pexels разрешают использование без обязательной ссылки; ссылки оставлены из вежливости).
-Картинки pinterest-1/2, candles-*, pillows-*, vases-*, bakeware-*, straws-* присланы владельцем сайта.
+Картинки pinterest-1/2, pillows-*, bakeware-*, straws-* присланы владельцем сайта.
 
 | Файл | Источник | Автор | Лицензия |
 |---|---|---|---|
@@ -12,7 +12,6 @@
 | own-4.jpg | https://www.pexels.com/photo/wood-couple-art-creative-9736680/ | Koolshooters | Pexels |
 | own-5.jpg | https://www.pexels.com/photo/handmade-pottery-collection-17586968/ | Mingche Lee | Pexels |
 | own-6.jpg | https://unsplash.com/photos/black-sideboard-with-artwork-and-plants-7lBrmIqyqVA | bixing sheng | Unsplash |
-| own-7.jpg | https://www.pexels.com/photo/vintage-wooden-bookshelf-with-antique-decor-37703238/ | aakashdeegutla | Pexels |
 | own-8.jpg | https://www.pexels.com/photo/elegantly-arranged-wooden-shelf-with-ceramic-decor-39965655/ | keeganjchecks | Pexels |
 | own-12.jpg | https://unsplash.com/photos/a-table-with-two-vases-and-a-lamp-on-it-f9mpWX2a-QU | Mary Skrynnikova | Unsplash |
 | own-13.jpg | https://www.pexels.com/photo/a-close-up-shot-of-pillows-on-a-bed-4271665/ | alleksana | Pexels |
@@ -20,13 +19,6 @@
 | j-bowls-1.jpg | https://unsplash.com/photos/white-ceramic-bowls-on-brown-wooden-table-f0DVSMW5Pxg | Andrew Valdivia | Unsplash |
 | j-pillows-1.jpg | https://www.pexels.com/photo/pillows-on-the-bed-7055754/ | Pavel Danilyuk | Pexels |
 | j-pillows-2.jpg | https://www.pexels.com/photo/lamps-over-pillows-on-bed-18601964/ | Aljona Ovtšinnikova | Pexels |
-| j-candles-1.jpg | https://www.pexels.com/photo/minimalist-tall-candle-in-modern-holder-39238773/ | Jessika Arraes | Pexels |
-| j-candles-2.jpg | https://www.pexels.com/photo/white-candle-holders-on-white-background-7302754/ | Cup of Couple | Pexels |
-| j-lamps-1.jpg | https://unsplash.com/photos/mushroom-lamp-on-a-wooden-cabinet-with-glass-doors-ehbFlJBwR7w | tommao wang | Unsplash |
-| j-lamps-2.jpg | https://www.pexels.com/photo/minimalist-bedroom-nightstand-with-lamp-and-vase-34794661/ | Anna Vlasova | Pexels |
-| j-lamps-3.jpg | https://unsplash.com/photos/a-white-lamp-sits-on-a-wooden-nightstand-L3dZoRESfmM | Evan Marvell | Unsplash |
-| j-vases-1.jpg | https://www.pexels.com/photo/a-close-up-shot-of-ceramic-vases-5598279/ | Anna Tarazevich | Pexels |
-| j-vases-2.jpg | https://www.pexels.com/photo/minimalist-vase-with-red-berries-in-soft-light-37909359/ | Pexels contributor | Pexels |
 | j-bakeware-1.jpg | https://www.pexels.com/photo/cupcakes-sprinkled-with-powdered-sugar-26832306/ | Melda Besir | Pexels |
 | j-straws-1.jpg | https://www.pexels.com/photo/a-glass-mug-with-stainless-straw-4856430/ | Vie Studio | Pexels |
 | j-own-1.jpg | https://www.pexels.com/photo/ceramics-on-wooden-shelves-6692149/ | Tara Winstead | Pexels |

@@ -61,24 +61,6 @@ window.CATEGORIES = [
     search: 'декоративная подушка'
   },
   {
-    id: 'candles', title: 'Свечи и подсвечники', icon: '🕯️', slots: 4,
-    note: 'Аромасвечи (чай, травы и всё такое), длинные необычные свечи без запаха или подсвечники: в Depo и Ksenukai есть цветные классные :3',
-    vibe: ['img/vibe/candles-daisy.jpg', 'img/vibe/j-candles-1.jpg', 'img/vibe/candles-wavy.jpg', 'img/vibe/j-candles-2.jpg'],
-    search: 'длинные свечи подсвечник цветное стекло'
-  },
-  {
-    id: 'vases', title: 'Ваза для цветов', icon: '🌷', slots: 2,
-    note: 'Было бы круто не бабушкинскую :)',
-    vibe: ['img/vibe/vases-zara-glass.jpg', 'img/vibe/j-vases-1.jpg', 'img/vibe/vases-red.jpg', 'img/vibe/j-vases-2.jpg', 'img/vibe/vases-iridescent.jpg'],
-    search: 'ваза для цветов современная'
-  },
-  {
-    id: 'lamps', title: 'Декоративный светильник', icon: '💡', slots: 2,
-    note: 'Какой-нибудь прикольный декоративный светильник: IKEA и Zara Home.',
-    vibe: ['img/vibe/j-lamps-1.jpg', 'img/vibe/j-lamps-2.jpg', 'img/vibe/j-lamps-3.jpg'],
-    search: 'декоративный настольный светильник'
-  },
-  {
     id: 'bakeware', title: 'Формы для запекания', icon: '🧁', slots: 3,
     note: 'Отдельные формочки: стеклянные или силиконовые (для кексиков). Духовки у нас нет, готовим во фритюрнице, поэтому формы должны в неё помещаться.',
     vibe: ['img/vibe/bakeware-silicone.jpg', 'img/vibe/j-bakeware-1.jpg'],
@@ -98,58 +80,6 @@ window.CATEGORIES = [
 ];
 
 window.EXAMPLES = [
-  /* ---------- Примеры: светильники IKEA ---------- */
-  { id: 'lamp-ikea-stockholm-2025', cat: 'lamps', shop: 'IKEA',
-    title: 'STOCKHOLM 2025: настольная лампа, жёлтый текстиль, 35 см',
-    url: 'https://www.ikea.com/lv/ru/p/stockholm-2025-lampa-nastolnaya-zheltyy-tekstil-40586216/',
-    image: 'img/products/ikea-stockholm-40586216.jpg' },
-  { id: 'lamp-ikea-spetsboj', cat: 'lamps', shop: 'IKEA',
-    title: 'SPETSBOJ: настольная лампа, регулируемая яркость, зелёный, 22 см',
-    url: 'https://www.ikea.com/lv/ru/p/spetsboj-lampa-nastolnaya-reguliruemaya-yarkost-zelenyy-70591612/',
-    image: 'img/products/ikea-spetsboj-70591612.jpg' },
-  { id: 'lamp-ikea-blasverk', cat: 'lamps', shop: 'IKEA',
-    title: 'BLÅSVERK: настольная лампа, бежевый, 36 см',
-    url: 'https://www.ikea.com/lv/ru/p/blasverk-lampa-nastolnaya-bezhevyy-70520926/',
-    image: 'img/products/ikea-blasverk-70520926.jpg' },
-  { id: 'lamp-ikea-dejsa', cat: 'lamps', shop: 'IKEA',
-    title: 'DEJSA: настольная лампа, бежевый / молочное стекло, 28 см',
-    url: 'https://www.ikea.com/lv/ru/p/dejsa-lampa-nastolnaya-bezhevyy-molochnyy-steklo-90404983/',
-    image: 'img/products/ikea-dejsa-90404983.jpg' },
-  { id: 'lamp-ikea-fado', cat: 'lamps', shop: 'IKEA',
-    title: 'FADO: настольная лампа, белый, 25 см',
-    url: 'https://www.ikea.com/lv/ru/p/fado-lampa-nastolnaya-belyy-80096372/',
-    image: 'img/products/ikea-fado-80096372.jpg' },
-  { id: 'lamp-ikea-varmblixt-orange', cat: 'lamps', shop: 'IKEA',
-    title: 'VARMBLIXT: LED настольная лампа / бра, оранжевое стекло, круглая, 30 см',
-    url: 'https://www.ikea.com/lv/ru/p/varmblixt-svetodiodnaya-nastolnaya-lampa-bra-oranzhevyy-steklo-krugloy-formy-80499199/',
-    image: 'img/products/ikea-varmblixt-80499199.jpg' },
-  { id: 'lamp-ikea-varmblixt', cat: 'lamps', shop: 'IKEA',
-    title: 'VARMBLIXT: LED настольная лампа / бра',
-    url: 'https://www.ikea.com/lv/ru/p/varmblixt-svetodiodnaya-nastolnaya-lampa-bra-70612940/',
-    image: 'img/products/ikea-varmblixt-70612940.jpg' },
-
-  /* ---------- Светильники: Zara Home ---------- */
-  { id: 'lamp-zara-wireless-1', cat: 'lamps', shop: 'Zara Home',
-    title: 'Беспроводная настольная лампа',
-    url: 'https://www.zarahome.com/lv/bezvadu-galda-lampa-l47160047?pelement=507772271',
-    image: 'img/products/zara-lamp-wireless-1.jpg' },
-  { id: 'lamp-zara-glass-sphere', cat: 'lamps', shop: 'Zara Home',
-    title: 'Беспроводная настольная лампа со стеклянной сферой',
-    url: 'https://www.zarahome.com/lv/bezvadu-galda-lampa-ar-stikla-sferu-l44335047?pelement=542876866',
-    image: 'img/products/zara-lamp-glass-sphere.jpg' },
-  { id: 'lamp-zara-simple-wireless', cat: 'lamps', shop: 'Zara Home',
-    title: 'Простая беспроводная настольная лампа',
-    url: 'https://www.zarahome.com/lv/vienkrasaina-bezvadu-galda-lampa-l46174047?pelement=542877326',
-    image: 'img/products/zara-lamp-simple-wireless.jpg' },
-  { id: 'lamp-zara-metal', cat: 'lamps', shop: 'Zara Home',
-    title: 'Беспроводная металлическая настольная лампа',
-    url: 'https://www.zarahome.com/lv/bezvadu-metala-galda-lampa-l47113047?pelement=542877313',
-    image: 'img/products/zara-lamp-metal.jpg' },
-  { id: 'lamp-zara-small-simple', cat: 'lamps', shop: 'Zara Home',
-    title: 'Маленькая простая настольная лампа',
-    url: 'https://www.zarahome.com/lv/maza-vienkrasaina-galda-lampa-l45193047?pelement=513215304',
-    image: 'img/products/zara-lamp-small-simple.jpg' },
-
   /* ---------- Вешалки ---------- */
   { id: 'hanger-ikea-bumerang-coat', cat: 'hangers', shop: 'IKEA',
     title: 'BUMERANG: плечики из массива дерева, естественный',
@@ -158,13 +88,7 @@ window.EXAMPLES = [
   { id: 'hanger-ikea-bumerang-strong', cat: 'hangers', shop: 'IKEA',
     title: 'BUMERANG: прочные плечики из массива дерева, естественный',
     url: 'https://www.ikea.com/lv/ru/p/bumerang-plechiki-estestvennyy-30238543/',
-    image: 'img/products/ikea-bumerang-30238543.jpg' },
-
-  /* ---------- Подсвечники ---------- */
-  { id: 'candle-ksenukai-domoletti-blue', cat: 'candles', shop: 'Ksenukai',
-    title: 'Подсвечник Domoletti EBL310076, стекло, 26,5 см, синий',
-    url: 'https://www.ksenukai.lv/ru/p/podsvechnik-domoletti-ebl310076-steklo-26-5-sm-siniy-tsv/xctk',
-    image: 'img/products/ksenukai-domoletti-blue.jpg' }
+    image: 'img/products/ikea-bumerang-30238543.jpg' }
 
   /* Шаблон для нового подарка (раскомментируй, поменяй id/cat/title/url):
   , { id: 'plate-1', cat: 'plates', title: 'Название', url: 'https://...', image: 'img/products/plate-1.jpg' }

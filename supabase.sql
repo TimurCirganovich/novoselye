@@ -48,9 +48,9 @@ create table if not exists public.category_slots (
 );
 insert into public.category_slots (category, slots) values
   ('plates', 3), ('dishes', 2), ('hangers', 3), ('bowls', 3), ('pillows', 2),
-  ('candles', 4), ('vases', 2), ('lamps', 2), ('bakeware', 3), ('straws', 2)
+  ('bakeware', 3), ('straws', 2)
 on conflict (category) do update set slots = excluded.slots;
-delete from public.category_slots where category not in ('plates','dishes','hangers','bowls','pillows','candles','vases','lamps','bakeware','straws');
+delete from public.category_slots where category not in ('plates','dishes','hangers','bowls','pillows','bakeware','straws');
 alter table public.category_slots enable row level security;
 revoke all on public.category_slots from anon, authenticated;
 
