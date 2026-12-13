@@ -767,11 +767,7 @@
   /* Информация, счётчик, часы                                          */
   /* ------------------------------------------------------------------ */
   function initInfo() {
-    const ev = CFG.event, dateEl = $('#info-date');
-    const parts = String(ev.date || '').match(/^(.*?)(\d{1,2}:\d{2})\s*$/);
-    if (ev.oldTime && parts) {
-      dateEl.innerHTML = esc(parts[1]) + '<s class="time-old" title="было">' + esc(ev.oldTime) + '</s> <b class="time-new">' + esc(parts[2]) + '</b>';
-    } else dateEl.textContent = ev.date || '—';
+    $('#info-date').textContent = CFG.event.date || '—';
     $('#info-address').textContent = CFG.event.address || '—';
     const map = safeUrl(CFG.event.mapsUrl);
     if (map) { const a = $('#info-map'); a.href = map; a.hidden = false; }
