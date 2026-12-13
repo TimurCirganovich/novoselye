@@ -46,7 +46,7 @@ window.CATEGORIES = [
     id: 'hangers', title: 'Вешалки (плечики)', icon: '🧥', slots: 3,
     note: 'Обычные деревянные вешалки-плечики для одежды.',
     vibe: ['img/vibe/hangers-1.jpg', 'img/vibe/hangers-2.jpg', 'img/vibe/hangers-3.jpg'],
-    search: 'деревянные вешалки плечики для одежды'
+    search: 'плечики деревянные'
   },
   {
     id: 'bowls', title: 'Пиалки (набор пиалочек)', icon: '🥣', slots: 3,
@@ -149,6 +149,16 @@ window.EXAMPLES = [
     title: 'Маленькая простая настольная лампа',
     url: 'https://www.zarahome.com/lv/maza-vienkrasaina-galda-lampa-l45193047?pelement=513215304',
     image: 'img/products/zara-lamp-small-simple.jpg' },
+
+  /* ---------- Вешалки ---------- */
+  { id: 'hanger-ikea-bumerang-coat', cat: 'hangers', shop: 'IKEA',
+    title: 'BUMERANG: плечики из массива дерева, естественный',
+    url: 'https://www.ikea.com/lv/ru/p/bumerang-plechiki-estestvennyy-90444267/',
+    image: 'img/products/ikea-bumerang-90444267.jpg' },
+  { id: 'hanger-ikea-bumerang-strong', cat: 'hangers', shop: 'IKEA',
+    title: 'BUMERANG: прочные плечики из массива дерева, естественный',
+    url: 'https://www.ikea.com/lv/ru/p/bumerang-plechiki-estestvennyy-30238543/',
+    image: 'img/products/ikea-bumerang-30238543.jpg' },
 
   /* ---------- Подсвечники ---------- */
   { id: 'candle-ksenukai-domoletti-blue', cat: 'candles', shop: 'Ksenukai',
