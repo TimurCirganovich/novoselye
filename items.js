@@ -43,8 +43,8 @@ window.CATEGORIES = [
     search: 'сервировочное блюдо керамика'
   },
   {
-    id: 'hangers', title: 'Вешалки (плечики)', icon: '🧥', slots: 3,
-    note: 'Обычные деревянные вешалки-плечики для одежды.',
+    id: 'hangers', title: 'Деревянные вешалки (плечики)', icon: '🧥', slots: 3,
+    note: 'Хорошо бы именно деревянные вешалки-плечики, самые обычные.',
     vibe: ['img/vibe/hangers-1.jpg', 'img/vibe/hangers-2.jpg', 'img/vibe/hangers-3.jpg'],
     search: 'плечики деревянные'
   },
@@ -88,7 +88,15 @@ window.EXAMPLES = [
   { id: 'hanger-ikea-bumerang-strong', cat: 'hangers', shop: 'IKEA',
     title: 'BUMERANG: прочные плечики из массива дерева, естественный',
     url: 'https://www.ikea.com/lv/ru/p/bumerang-plechiki-estestvennyy-30238543/',
-    image: 'img/products/ikea-bumerang-30238543.jpg' }
+    image: 'img/products/ikea-bumerang-30238543.jpg' },
+  { id: 'hanger-pepco-339558', cat: 'hangers', shop: 'Pepco',
+    title: 'Деревянные плечики, комплект 6 шт., белые',
+    url: 'https://pepco.lv/products/koka-pakaramie-339558',
+    image: 'img/products/pepco-hangers-339558.jpg' },
+  { id: 'hanger-pepco-339559', cat: 'hangers', shop: 'Pepco',
+    title: 'Деревянные плечики, комплект 7 шт.',
+    url: 'https://pepco.lv/products/koka-pakaramie-339559',
+    image: 'img/products/pepco-hangers-339559.jpg' }
 
   /* Шаблон для нового подарка (раскомментируй, поменяй id/cat/title/url):
   , { id: 'plate-1', cat: 'plates', title: 'Название', url: 'https://...', image: 'img/products/plate-1.jpg' }

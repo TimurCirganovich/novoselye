@@ -416,7 +416,7 @@
   /* Рендер вишлиста                                                    */
   /* ------------------------------------------------------------------ */
   const SEARCH_SHOPS = [
-    ['IKEA', 'ikea.com/lv/ru'], ['Zara Home', 'zarahome.com/lv'], ['Ksenukai', 'ksenukai.lv'], ['Depo', 'online.depo.lv']
+    ['IKEA', 'ikea.com/lv/ru'], ['Zara Home', 'zarahome.com/lv'], ['Ksenukai', 'ksenukai.lv'], ['Depo', 'online.depo.lv'], ['Pepco', 'pepco.lv']
   ];
 
   function searchRow(cat) {
